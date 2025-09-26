@@ -1,0 +1,7 @@
+<svg width="180" height="28" viewBox="0 0 180 28" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect x="0" y="2" width="36" height="24" rx="6" fill="#ffffff"/>
+  <path d="M12 9h4v10h-2V11h-2V9z" fill="#0b6e62"/>
+  <path d="M20 9h2v10h-2V9z" fill="#0b6e62"/>
+  <text x="44" y="20" font-family="Inter, Arial" font-size="14" font-weight="700" fill="#ffffff">MedicaidExpress</text>
+  <text x="156" y="20" font-family="Inter, Arial" font-size="10" font-weight="600" fill="#e6fffb">by vimo</text>
+</svg>
